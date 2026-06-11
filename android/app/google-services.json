@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "113070989178",
+    "project_id": "sfwapp-545d0",
+    "storage_bucket": "sfwapp-545d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113070989178:android:33cd91ab3cacdf984800c3",
+        "android_client_info": {
+          "package_name": "com.sfw.sfw_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-KLK2WbEnSMDMnx3aeKvYB04whH8n9_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
