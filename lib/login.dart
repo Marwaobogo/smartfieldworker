@@ -8,6 +8,7 @@ import 'package:sfw_app/dashboard.dart';
 import 'package:sfw_app/services/database.dart'; // Import SQLite helper layer
 import 'package:sfw_app/supervisor.dart'; // Ensure this path matches your supervisor page file
 import 'package:sfw_app/admin/admin_dashboard.dart'; // Ensure this path matches your admin page file
+import 'package:sfw_app/security/finger.dart';
 
 // // Matches password hashing configuration used during registration
 // String hashPassword(String password) {
@@ -81,8 +82,10 @@ class _LoginPageState extends State<LoginPage> {
         Navigator.pushReplacement(
           context,
           MaterialPageRoute(
-            builder: (context) => SessionTimeoutWrapper(
-              child: destinationScreen,
+            builder: (context) => AuthGate(
+              child: SessionTimeoutWrapper(
+                child: destinationScreen,
+              ),
             ),
           ),
         );
